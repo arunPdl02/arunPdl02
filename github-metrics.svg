@@ -11,7 +11,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    12 Languages
+                    13 Languages
                 </h2>
             </section>
             <section class="column">
@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="345.6585638942871" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="345.6585638942871" y="0" width="60.0445388115345" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="405.7031027058216" y="0" width="13.6892084000312" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="419.39231110585285" y="0" width="12.998394026060595" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="432.3907051319135" y="0" width="11.191405744109344" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="443.5821108760228" y="0" width="10.857175060863165" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="454.43928593688594" y="0" width="4.446772022239548" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="458.8860579591255" y="0" width="1.1139420408745186" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="345.12182499372096" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="345.12182499372096" y="0" width="59.95130160258584" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="405.07312659630685" y="0" width="13.667951786037685" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="418.74107838234454" y="0" width="12.978210109191672" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="431.71928849153625" y="0" width="11.17402772012172" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="442.893316211658" y="0" width="10.840316030553694" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="453.7336322422116" y="0" width="4.439867071008497" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="458.17349931322013" y="0" width="1.8265006867799154" height="8" fill="#000080"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -75,9 +75,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#f34b7d" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#000080" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        C++
+                        Lua
                     </div>
                 </div>
             </section>
@@ -120,7 +120,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~1
+                            Average per day at ~1.01
                         </div>
                     </section>
                 </div>
@@ -1096,7 +1096,14 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-10.2, 12)">
+                            <g transform="translate(-10.2, 11.454545454545453)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.5454545454545454 0,1.5454545454545454 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5454545454545454 1.7,2.5454545454545454 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(44.199999999999996, 26)">
+                            <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
